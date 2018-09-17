@@ -1,7 +1,7 @@
 Blöcke
 ======
 
-Jeder [Abschnitt](structure.md) wird als eigene Seite dargestellt und kann beliebig viele _Blöcke_ enthalten.
+Jeder Abschnitt wird als eigene Seite dargestellt und kann beliebig viele Blöcke enthalten.
 
 Folgende Blocktypen sind in Courseware enthalten:
 
