@@ -1,5 +1,5 @@
 Für die Version 3.x wird 
-* StudIP Version >= 3.4
+* StudIP Version 3.4.x-3.5.x
 * PHP Version >= 5.4
 benötigt.
 
