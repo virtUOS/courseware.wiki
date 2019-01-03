@@ -248,6 +248,17 @@ _Autorenansicht des Quiz-Blocks_
 _Studentenansicht des Quiz-Blocks_
 
 
+Schreibmaschine
+-----
+Dieser Block lässt einen Text Zeichen für Zeichen erscheinen.
+
+![Autorenansicht des Schreibmaschine-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/typewriterBlock_edit.png)
+_Autorenansicht des Schreibmaschine-Blocks_
+
+![Studentenansicht des Schreibmaschine-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/typewriterBlock.png)
+_Studentenansicht des Schreibmaschine-Blocks_
+
+
 Suche
 -----
 Der Such-Block ermöglicht das Suchen innerhalb der Courseware einer Veranstaltung. 
@@ -258,6 +269,18 @@ _Autorenansicht des Such-Blocks_
 
 ![Studentenansicht des Such-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/searchBlock.png)
 _Studentenansicht des Such-Blocks_
+
+
+Termin
+-----
+Der Termin-Block kann einen Termin als Datum oder als Countdown bis zu einem bestimmten Datum anzeigen.
+Der Termin lässt sich als ical Datei herunterladen.
+
+![Autorenansicht des Termin-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/dateBlock_edit.png)
+_Autorenansicht des Termin-Blocks_
+
+![Studentenansicht des Termin-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/dateBlock.png)
+_Studentenansicht des Termin-Blocks_
 
 
 Video
