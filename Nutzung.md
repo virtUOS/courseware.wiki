@@ -21,6 +21,12 @@ Die Blöcke lassen sich nach ihrer Funktion sortieren.
 
 ![Blöcke gefiltert nach interaktion](https://github.com/virtUOS/courseware/blob/master/docs/img/block_adder_interaction.png)
 
+Blöcke die Sie häufig benutzen können Sie sich in den Favoriten bereitlegen.
+
+![Blöcke gefiltert nach interaktion](https://github.com/virtUOS/courseware/blob/master/docs/img/block_favs_edit.png)
+
+![Blöcke gefiltert nach interaktion](https://github.com/virtUOS/courseware/blob/master/docs/img/block_favs.png)
+
 Über den Knopf "Einstellungen" erreicht man die Seite der 
 Courseware-Konfiguration. Hier sind verschiedenste Einstellungen zum Verhalten der 
 Courseware möglich.
