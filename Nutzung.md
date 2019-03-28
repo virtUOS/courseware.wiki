@@ -2,7 +2,7 @@ Courseware nutzen
 =================
 
 Aktivieren Sie das Inhaltselement "Courseware" in einem bereits existierenden Kurs 
-und wechseln Sie in den Reiter "Courseware".
+über den Reiter "mehr". Wechseln Sie anschließend auf den Reiter "Courseware".
 
 ![Courseware direkt nach der Aktivierung](https://github.com/virtUOS/courseware/blob/master/docs/img/start.png)
 
