@@ -1,6 +1,3 @@
-Blöcke
-======
-
 Jeder Abschnitt wird als eigene Seite dargestellt und kann beliebig viele Blöcke enthalten.
 
 Folgende Blocktypen sind in Courseware enthalten:
