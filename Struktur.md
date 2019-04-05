@@ -1,7 +1,3 @@
-Strukturierung
-==============
-
-
 Kapitel, Unterkapitel, Abschnitte
 ---------------------------------
 
