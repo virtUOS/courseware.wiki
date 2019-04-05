@@ -1,6 +1,3 @@
-Courseware nutzen
-=================
-
 Aktivieren Sie das Inhaltselement "Courseware" in einem bereits existierenden Kurs 
 über den Reiter "mehr". Wechseln Sie anschließend auf den Reiter "Courseware".
 
