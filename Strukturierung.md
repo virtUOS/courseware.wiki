@@ -20,3 +20,13 @@ auch abgeschaltet werden.
 ![klassische Navigation, dritte Ebene in Kapitelnavigation, dritte Ebene deaktiviert](https://github.com/virtUOS/courseware/blob/master/docs/img/sections.png)
 
 *klassische Navigation, dritte Ebene in Kapitelnavigation, dritte Ebene deaktiviert*
+
+
+Struktur bearbeiten
+-------------------
+
+Unter "Struktur bearbeiten" können Kapitel, Unterkapitel, Abschnitte und Blöcke sortiert werden. Im Gegensatz zur Autorenansicht, in der die Reihenfolge der Elemente bearbeitet werden kann, können hier Elemente in andere übergeordnete Elemente einsortiert werden. Mit einem Klick öffnet sie das Element und zeigt die enthaltenen Elemente. Durch klicken und ziehen lassen sich die Elemente verschieben.
+
+Außerdem lassen sich Elemente aus Courseware-Archiven (Exportdateien) oder anderen Veranstaltungen in denen Sie Dozent sind einsortieren. Hierbei wird eine Kopie des Elements erzeugt. Dazugehörige Dateien werden im Dateibereich abgelegt.
+
+ ![Struktur bearbeiten](https://github.com/virtUOS/courseware/blob/master/docs/img/blockmanager.png)
