@@ -19,6 +19,10 @@ _Autorenansicht des Audio-Blocks_
 ![Studentenansicht des Audio-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/audioBlock.png)
 _Studentenansicht des Audio-Blocks_
 
+Audio Galerie
+-------------
+In der Audio Galerie kann jeder Teilnehmer eine Audiodatei mit seinem Gerät aufnehmen. Hierzu wird Entweder das Mikrofon, Headset oder Smartphones benötigt.
+Jeder Teilnehmer kann die Aufnahmen der anderen Teilnehmer anhören. 
 
 Bestätigung
 -----------
@@ -165,6 +169,9 @@ _Studentenansicht des Kommentare & Diskussion Blocks_
 ![Diskussionsübersicht für Lehrende](https://github.com/virtUOS/courseware/blob/master/docs/img/cpo_post.png)
 _Diskussionsübersicht für Lehrende_
 
+Leinwand
+--------
+Der Leinwand Block ermöglicht es dem Nutzer auf einer freien Fläche oder einem Bild zu zeichnen und zu schreiben. Der Dozent hat die Möglichkeit eine Datei aus dem Dateibereich oder von einer URL als Hintergrund auszuwählen. Zeichnungen und Texte werden für jeden Nutzer individuell gespeichert. Es ist möglich einzelne Schritte rückgängig zumachen. Das bearbeitete Bild kann heruntergeladen werden. 
 
 Lernkarten
 ----------
