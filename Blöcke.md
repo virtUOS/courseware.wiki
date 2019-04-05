@@ -176,6 +176,12 @@ Leinwand
 --------
 Der Leinwand Block ermöglicht es dem Nutzer auf einer freien Fläche oder einem Bild zu zeichnen und zu schreiben. Der Dozent hat die Möglichkeit eine Datei aus dem Dateibereich oder von einer URL als Hintergrund auszuwählen. Zeichnungen und Texte werden für jeden Nutzer individuell gespeichert. Es ist möglich einzelne Schritte rückgängig zumachen. Das bearbeitete Bild kann heruntergeladen werden. 
 
+![Autorenansicht des Leinwand-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/canvasBlock_edit.png)
+_Autorenansicht des Leinwand-Blocks_
+
+![Studentenansicht des Leinwand-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/canvasBlock.png)
+_Studentenansicht des Leinwand-Blocks_
+
 Lernkarten
 ----------
 Der Lernkarten-Block kann ein Set beliebig vieler Karten enthalten. Auf die Vorder- und Rückseite
