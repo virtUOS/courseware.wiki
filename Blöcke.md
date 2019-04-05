@@ -24,6 +24,9 @@ Audio Galerie
 In der Audio Galerie kann jeder Teilnehmer eine Audiodatei mit seinem Gerät aufnehmen. Hierzu wird Entweder das Mikrofon, Headset oder Smartphones benötigt.
 Jeder Teilnehmer kann die Aufnahmen der anderen Teilnehmer anhören. 
 
+![Studentenansicht des Audio-Galerie-Blocks](https://github.com/virtUOS/courseware/blob/master/docs/img/audioGalleryBlock.png)
+_Studentenansicht des Audio-Galerie-Blocks_
+
 Bestätigung
 -----------
 In einer Courseware die sequentiell abgearbeitet werden soll müssen die in einer Sektion enthaltenen Blöcke bearbeitet werden damit das nächste Kapitel aufgerufen werden kann.
