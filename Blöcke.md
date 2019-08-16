@@ -296,6 +296,10 @@ _Autorenansicht des Termin-Blocks_
 _Studentenansicht des Termin-Blocks_
 
 
+Verweissensitive Grafik
+-----
+Mit diesem Block lassen sich auf einem Bild an frei wählbaren Stellen Links innerhalb der Courseware und auf externe Seiten setzen.
+
 Video
 -----
 Der Video-Block bettet ein Video aus verschiedensten Quellen in Courseware ein. Folgende Optionen stehen zur Auswahl:
